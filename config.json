@@ -1,0 +1,74 @@
+{
+  "plaatsen": ["Ede", "Utrecht", "Amsterdam"],
+  "straal_km": 5,
+  "max_dagen_oud": 14,
+
+  "zoektermen": [
+    "customer success manager",
+    "customer success specialist",
+    "customer success medewerker",
+    "customer success",
+    "procesverbeteraar",
+    "process improvement specialist",
+    "procesmanager",
+    "procesoptimalisatie",
+    "continuous improvement specialist",
+    "commercieel medewerker binnendienst",
+    "medewerker binnendienst",
+    "sales support medewerker",
+    "sales support specialist",
+    "customer service specialist",
+    "account support",
+    "business support",
+    "contractbeheer",
+    "CRM medewerker",
+    "CRM specialist",
+    "operations coordinator"
+  ],
+
+  "titel_moet_bevatten": [
+    "customer success", "klantsucces", "proces", "process", "improvement", "verbeter",
+    "binnendienst", "sales support", "sales-support", "customer service", "customer care",
+    "account support", "business support", "contractbeheer", "contract", "crm",
+    "operations", "klantenservice", "klantadviseur", "relatiebeheer", "service coordinator"
+  ],
+
+  "titel_uitsluiten": [
+    "salesforce", "stage", "stagiair", "intern\\b", "trainee", "bbl", "werkstudent", "bijbaan",
+    "monteur", "technicus", "chauffeur", "operator", "productie", "magazijn", "logistiek medewerker",
+    "engineer", "developer", "architect", "consultant salesforce", "junior salesforce",
+    "senior", "lead\\b", "head of", "director", "vp\\b", "manager finance", "controller",
+    "freelance", "interim", "detachering", "zzp", "student"
+  ],
+
+  "omschrijving_uitsluiten": [
+    "vloeiend duits", "fluent in german", "german speaking", "duitstalig", "native german",
+    "vloeiend frans", "fluent in french", "franstalig", "french speaking",
+    "vloeiend spaans", "fluent in spanish", "italian", "nordic", "scandinavian",
+    "uitzendbasis", "ploegendienst", "nachtdienst"
+  ],
+
+  "bedrijven_uitsluiten": [
+    "randstad", "youngcapital", "tempo-team", "tempo team", "brunel", "adecco", "manpower",
+    "start people", "trend people", "olympia", "unique", "yacht", "michael page", "page personnel",
+    "hays", "robert half", "jobbird", "jooble", "talent.com", "adams multilingual", "independent recruiters",
+    "undutchables", "spirit support", "jobz-on", "van nes", "profield", "pro industry",
+    "salesforce", "capgemini", "incentro", "linden-it"
+  ],
+
+  "stijl_plus": [
+    "informeel", "informal", "startup", "start-up", "scale-up", "scaleup", "hybride", "hybrid",
+    "ambitieus", "ambitious", "jong team", "borrel", "vrijdagmiddagborrel", "ruimte voor eigen initiatief",
+    "platte organisatie", "korte lijnen", "dynamisch", "kantoor in het hart", "station", "centraal"
+  ],
+  "stijl_min": [
+    "dresscode", "formeel", "corporate", "cao metaal", "industrieterrein", "bedrijventerrein",
+    "ploegendienst", "verplicht kantoor"
+  ],
+
+  "bedrijfsfeeds": [
+    { "naam": "4PS",     "type": "greenhouse", "token": "4psnl" },
+    { "naam": "IG&H",    "type": "recruitee",  "token": "igh" },
+    { "naam": "Weeztix", "type": "recruitee",  "token": "weeztix" }
+  ]
+}
